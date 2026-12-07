@@ -33,7 +33,7 @@ test("requestPccc 은(는) 인증 헤더와 경로로 호출한다", async funct
 test("getPccc 은(는) 인증 헤더와 경로로 호출한다", async function () {
 	const s = await serve(function (req, res) { ok(res); });
 	try {
-		const result = await lib.getPccc({"tx_id":"sample-tx_id","job_id":"JOB1"}, { apiKey: "KEY", baseUrl: s.base });
+		const result = await lib.getPccc({"tx_id":"sample-tx_id"}, { apiKey: "KEY", baseUrl: s.base });
 		assert.strictEqual(result.api.success, true);
 		assert.strictEqual(s.seen[0].method, "POST");
 		assert.strictEqual(s.seen[0].url, "/rest/get_pccc");
