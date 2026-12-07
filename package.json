@@ -1,0 +1,52 @@
+{
+  "name": "korean-pccc",
+  "version": "1.0.0",
+  "description": "본인 승인 후 개인통관고유부호를 조회하는 Node.js 라이브러리 | Look up a Korean personal customs clearance code after phone approval.",
+  "keywords": [
+    "korean",
+    "korea",
+    "pccc",
+    "customs",
+    "personal-customs-code",
+    "import",
+    "개인통관고유부호",
+    "통관부호조회",
+    "개인통관부호",
+    "해외직구",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/req_pccc?utm_source=npm&utm_medium=lib&utm_campaign=korean-pccc",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-pccc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-pccc/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
