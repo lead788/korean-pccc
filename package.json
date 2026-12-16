@@ -1,6 +1,6 @@
 {
   "name": "korean-pccc",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "본인 승인 후 개인통관고유부호를 조회하는 Node.js 라이브러리 | Look up a Korean personal customs clearance code after phone approval. | requestPccc() | APICK REST API client",
   "keywords": [
     "korean",
